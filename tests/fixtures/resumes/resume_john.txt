@@ -1,0 +1,4 @@
+John Resume
+
+Skills: Python, document processing, MCP integrations.
+

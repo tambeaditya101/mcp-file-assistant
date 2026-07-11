@@ -1,0 +1,4 @@
+Jane Resume
+
+Jane is a data analyst with experience in SQL, reporting, and stakeholder
+communication updated via write_file method.

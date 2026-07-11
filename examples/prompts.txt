@@ -1,0 +1,4 @@
+Read all resumes
+Find resumes mentioning Python
+Create summary for resume_john.txt
+

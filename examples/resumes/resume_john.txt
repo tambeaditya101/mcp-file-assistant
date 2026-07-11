@@ -1,0 +1,4 @@
+John Resume
+
+John is a Python developer with experience building document processing
+systems, MCP integrations, and automated search workflows updated with write path.

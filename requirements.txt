@@ -1,0 +1,12 @@
+# Runtime dependencies
+mcp>=1.27,<2
+pydantic
+pydantic-settings
+python-dotenv
+watchdog
+pypdf
+python-docx
+
+# Test dependencies
+pytest
+pytest-asyncio
